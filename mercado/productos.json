@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nombre": "arquero",
+    "precio": 2,
+    "stock": 10,
+    "imagen": "https://data.aoe4world.com/images/units/archer-2.png"
+  },
+  {
+    "id": 2,
+    "nombre": "lancero",
+    "precio": 8,
+    "stock": 5,
+    "imagen": "https://data.aoe4world.com/images/units/spearman-1.png"
+  },
+  {
+    "id": 3,
+    "nombre": "caballero",
+    "precio": 5,
+    "stock": 8,
+    "imagen": "https://data.aoe4world.com/images/units/knight-2.png"
+  }
+]

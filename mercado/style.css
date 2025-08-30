@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #ffffff;
+}
+
+#catalogo {
+   display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.producto {
+  background: rgb(255, 255, 255);
+  padding: 10px;
+  border: 1px solid #a1a0a0;
+  width: 200px;
+}
+
+.producto img {
+     text-align: center;
+  margin: auto;
+  width: 100%;
+}
+
+button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: #F0C778;
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+}
+h1, h2, h3, p {
+  text-align: center;
+}
